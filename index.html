@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSA Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">DS</div>
+      <div>
+        <h2>DSA Visualizer</h2>
+        <p>Interactive Learning</p>
+      </div>
+    </div>
+
+    <p class="nav-heading">DATA STRUCTURES</p>
+
+    <nav id="structureMenu">
+      <button class="nav-btn active" data-structure="stack">Stack</button>
+      <button class="nav-btn" data-structure="queue">Queue</button>
+      <button class="nav-btn" data-structure="singly">Singly Linked List</button>
+      <button class="nav-btn" data-structure="doubly">Doubly Linked List</button>
+      <button class="nav-btn" data-structure="circular">Circular Linked List</button>
+      <button class="nav-btn" data-structure="hash">Hash Table</button>
+      <button class="nav-btn" data-structure="sparse">Sparse Matrix</button>
+
+      <p class="nav-heading algorithm-heading">TREES & ALGORITHMS</p>
+
+      <button class="nav-btn" data-structure="hanoi">Tower of Hanoi</button>
+      <button class="nav-btn" data-structure="binary">Binary Tree</button>
+      <button class="nav-btn" data-structure="bst">Binary Search Tree</button>
+      <button class="nav-btn" data-structure="avl">AVL Tree</button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span class="status-dot"></span>
+      Interactive Learning Mode
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="breadcrumb">DSA / VISUALIZATION</p>
+        <h1 id="pageTitle">Stack</h1>
+      </div>
+      <div class="top-tag">DATA STRUCTURES & ALGORITHMS</div>
+    </header>
+
+    <section class="intro">
+      <div>
+        <span class="eyebrow">INTERACTIVE LEARNING</span>
+        <h2 id="structureName">Stack</h2>
+        <p id="structureDescription">
+          A linear data structure that follows the Last In, First Out principle.
+        </p>
+      </div>
+      <div class="complexity" id="complexity">
+        <span>OPERATIONS</span>
+        <strong>O(1)</strong>
+      </div>
+    </section>
+
+    <section class="workspace">
+
+      <div class="panel control-panel">
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">CONTROL PANEL</span>
+            <h3>Perform Operations</h3>
+          </div>
+          <span class="panel-icon">⌘</span>
+        </div>
+
+        <label for="operationSelect">Select Operation</label>
+        <select id="operationSelect"></select>
+
+        <div id="fields"></div>
+
+        <button id="runBtn" class="primary-btn">Execute Operation →</button>
+        <button id="resetBtn" class="secondary-btn">Reset Structure</button>
+
+        <div class="message" id="message">
+          Ready. Choose an operation.
+        </div>
+      </div>
+
+      <div class="panel visual-panel">
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">LIVE SIMULATION</span>
+            <h3>Visualization</h3>
+          </div>
+          <span class="live-indicator">
+            <span class="status-dot"></span> LIVE
+          </span>
+        </div>
+
+        <div class="visual-area" id="visualization">
+          <div class="empty-state">
+            <div class="empty-symbol">◇</div>
+            <h3>Ready to Visualize</h3>
+            <p>Perform an operation to see the structure here.</p>
+          </div>
+        </div>
+
+        <div class="legend">
+          <span><i class="legend-purple"></i> Active Element</span>
+          <span><i class="legend-grey"></i> Structure</span>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="panel info-panel">
+      <div class="panel-heading">
+        <div>
+          <span class="eyebrow">CONCEPT OVERVIEW</span>
+          <h3>How it works</h3>
+        </div>
+      </div>
+      <p id="conceptText">
+        A stack follows LIFO. The last element inserted is the first element removed.
+      </p>
+      <div class="info-bottom">
+        <div>
+          <span class="eyebrow">TIME COMPLEXITY</span>
+          <strong id="timeComplexity">O(1)</strong>
+        </div>
+        <div>
+          <span class="eyebrow">SPACE COMPLEXITY</span>
+          <strong id="spaceComplexity">O(n)</strong>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      DSA Visualizer <span>•</span> Learn. Perform. Visualize.
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
